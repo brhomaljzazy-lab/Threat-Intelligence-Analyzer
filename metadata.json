@@ -1,0 +1,8 @@
+{
+  "name": "Akira Threat Intelligence Report",
+  "description": "Source-graded Akira ransomware threat intelligence report with interactive MITRE ATT&CK matrix, CISA KEV live catalog, IOC exporter, and ThreatTag ML entity classifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

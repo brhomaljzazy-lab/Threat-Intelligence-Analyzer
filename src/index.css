@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #0c0c0e;
+  --color-obsidian-surface: #131316;
+  --color-obsidian-elevated: #18181c;
+  --color-amber-accent: #e39a5f;
+  --color-steel-accent: #7ba1c7;
+  --color-crimson-alert: #e05252;
+  --color-teal-verified: #4fb3a5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+    font-family: var(--font-sans);
+    background-color: #0c0c0e;
+    color: #ededef;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Signature architectural dotted grid bands matching the design system */
+.dotted-band {
+  background-color: #0f0f12;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 6px 6px;
+}
+
+.dotted-rail {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.11) 1px, transparent 1px);
+  background-size: 6px 6px;
+}
+
+/* Subtle warm glow under focal hero/section elements */
+.spotlight-dark {
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 45%,
+    rgba(227, 154, 95, 0.06) 0%,
+    rgba(123, 161, 199, 0.03) 45%,
+    transparent 75%
+  );
+}
+
+/* Crisp framed button glow matching screenshot CTAs */
+.btn-framed {
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(20, 20, 24, 0.9);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-framed::after {
+  content: "";
+  position: absolute;
+  left: 15%;
+  right: 15%;
+  bottom: -1px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(227, 154, 95, 0.75), transparent);
+}
+
+.btn-framed:hover {
+  border-color: rgba(227, 154, 95, 0.55);
+  background: rgba(28, 28, 34, 0.95);
+}
+
+/* Tabular numbers everywhere numeric data lives */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal nav overflow on small viewports */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

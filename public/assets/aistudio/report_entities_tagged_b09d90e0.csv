@@ -1,0 +1,168 @@
+term,label,runner_up,margin,method,in_training,flag,kind,count
+T1486,TECHNIQUE,LOC,1.1,rule,False,,attack_id,3
+T1059.001,TECHNIQUE,LOC,1.14,rule,False,,attack_id,3
+T1490,TECHNIQUE,LOC,1.11,rule,False,,attack_id,3
+T1489,TECHNIQUE,LOC,1.07,rule,False,,attack_id,2
+T1485,TECHNIQUE,LOC,1.08,rule,False,,attack_id,3
+T1047,TECHNIQUE,GROUP,1.14,rule,False,,attack_id,3
+T1547.001,TECHNIQUE,GROUP,1.11,rule,False,,attack_id,3
+T1055,TECHNIQUE,LOC,1.15,rule,False,,attack_id,3
+powershell.exe.log,IOC,MALWARE,1.26,rule,False,,file,8
+program.exe,IOC,TOOL,1.16,rule,False,,file,1
+akira_readme.txt,IOC,TECHNIQUE,0.99,rule,False,,file,2
+Log-22-07-2024-08-55-11.txt,IOC,MALWARE,1.12,rule,False,,file,2
+query.prod.cms.rt.microsoft.com,IOC,ORG,1.09,rule,False,,domain,2
+res.public.onecdn.static.microsoft,IOC,TECHNIQUE,0.98,rule,False,,domain,2
+store-images.s-microsoft.com,IOC,ORG,1.12,rule,False,,domain,2
+tse1.mm.bing.net,IOC,MALWARE,1.27,rule,False,,domain,2
+www.microsoft.com,IOC,TECHNIQUE,1.05,rule,False,,domain,2
+cisa.gov,IOC,LOC,1.24,rule,False,,domain,6
+github.com,IOC,LOC,1.18,rule,False,,domain,1
+ic3.gov,IOC,MALWARE,1.02,rule,False,,domain,1
+techtarget.com,IOC,MALWARE,1.11,rule,False,,domain,1
+idtechwire.com,IOC,TECHNIQUE,0.96,rule,False,,domain,1
+attack.mitre.org,IOC,ORG,1.11,rule,False,,domain,2
+huntress.com,IOC,TECHNIQUE,0.94,rule,False,,domain,1
+virustotal.com,IOC,TECHNIQUE,1.12,rule,False,,domain,1
+mitre-attack.github.io,IOC,TECHNIQUE,1.03,rule,False,,domain,1
+Akira report,LOC,TECHNIQUE,1.0,model,False,check,markup,1
+Windows + ESXi,TECHNIQUE,ORG,1.11,model,False,check,markup,1
+not executed,TECHNIQUE,TACTIC,1.06,model,False,check,markup,1
+C:\Users\<USER>\Desktop\program.exe,TECHNIQUE,ORG,1.22,model,False,check,markup,1
+arika,LOC,MALWARE,1.0,model,False,check,markup,2
+akira,LOC,ORG,1.18,model,False,check,markup,1
+Win32_Shadowcopy,TECHNIQUE,GROUP,1.14,model,False,check,markup,2
+ThreatFox,TECHNIQUE,ORG,0.04,model,False,review,markup,3
+Navigator layer,ORG,MALWARE,1.08,model,False,check,markup,1
+Get-WmiObject,TECHNIQUE,MALWARE,1.02,model,False,check,markup,1
+Remove-WmiObject,TECHNIQUE,MALWARE,1.17,model,False,check,markup,1
+August 2023,ORG,TECHNIQUE,1.04,model,False,check,markup,1
+Late September 2025,MALWARE,TECHNIQUE,0.96,model,False,review,markup,1
+PowerShell,TECHNIQUE,MALWARE,1.21,model,True,,attack_name,6
+Inhibit System Recovery,TECHNIQUE,TACTIC,1.28,model,False,check,attack_name,1
+Data Encrypted for Impact,TECHNIQUE,TACTIC,1.29,model,False,check,attack_name,1
+Service Stop,TECHNIQUE,ORG,1.18,model,False,check,attack_name,2
+Data Destruction,TACTIC,TECHNIQUE,0.97,model,False,check,attack_name,2
+Windows Management Instrumentation,TECHNIQUE,ORG,1.21,model,False,check,attack_name,1
+Registry Run Keys / Startup Folder,TECHNIQUE,ORG,1.26,model,False,check,attack_name,1
+Process Injection,TECHNIQUE,TACTIC,1.21,model,True,,attack_name,1
+Akira Ransomware,TECHNIQUE,CON,1.12,model,False,check,proper_noun,2
+ATT&CK,MALWARE,TECHNIQUE,0.96,model,False,review,proper_noun,12
+IOCs,TECHNIQUE,ORG,1.02,model,False,check,proper_noun,2
+KEV,MALWARE,TECHNIQUE,1.0,model,False,review,proper_noun,3
+TLP,CON,TECHNIQUE,1.02,model,False,review,proper_noun,2
+CLEAR,ORG,TECHNIQUE,0.97,model,False,check,proper_noun,1
+CISA/FBI,ORG,LOC,1.25,model,False,check,proper_noun,1
+AA24-109A,TECHNIQUE,LOC,1.03,model,False,check,proper_noun,4
+Akira,LOC,ORG,1.18,model,False,check,proper_noun,8
+CISA,ORG,LOC,1.21,model,True,,proper_noun,23
+ESXi,ORG,LOC,1.08,model,False,check,proper_noun,3
+Cybersecurity Diploma,ORG,TECHNIQUE,1.21,model,False,check,proper_noun,1
+Report,TECHNIQUE,MALWARE,1.02,model,False,check,proper_noun,1
+Team,TECHNIQUE,ORG,2.04,model,False,check,proper_noun,1
+IOC,ORG,TECHNIQUE,1.08,model,False,check,proper_noun,4
+Admiralty,ORG,LOC,1.14,model,False,check,proper_noun,2
+MITRE,ORG,TECHNIQUE,1.23,model,True,,proper_noun,7
+IDs,TECHNIQUE,LOC,1.06,model,False,check,proper_noun,1
+VirusTotal,CON,TECHNIQUE,1.2,model,True,,proper_noun,10
+Windows,TECHNIQUE,CON,1.2,model,False,check,proper_noun,2
+Sigma,LOC,TECHNIQUE,2.09,model,False,check,proper_noun,1
+SHA-256,LOC,TECHNIQUE,1.01,model,False,check,proper_noun,2
+EXE,TECHNIQUE,TOOL,1.17,model,False,check,proper_noun,1
+PE32,GROUP,LOC,1.0,model,False,review,proper_noun,1
+GUI,LOC,ORG,0.97,model,False,check,proper_noun,1
+Microsoft Windows Compiler,TECHNIQUE,ORG,1.11,model,False,check,proper_noun,1
+Microsoft Visual,ORG,TECHNIQUE,1.02,model,False,check,proper_noun,1
+Microsoft Linker,ORG,TECHNIQUE,1.01,model,False,check,proper_noun,1
+Visual Studio,TECHNIQUE,ORG,1.16,model,False,check,proper_noun,1
+UTC,LOC,ORG,1.06,model,False,check,proper_noun,5
+MALWARE,CON,TECHNIQUE,1.14,model,True,,proper_noun,1
+STEALER,MALWARE,TACTIC,0.94,model,False,review,proper_noun,1
+RANSOM,TECHNIQUE,CON,1.18,model,False,check,proper_noun,1
+TROJAN,CON,LOC,1.2,model,False,review,proper_noun,1
+EVADER,TACTIC,MALWARE,1.12,model,False,check,proper_noun,1
+INFO,TECHNIQUE,ORG,1.06,model,False,check,proper_noun,1
+WmiObject,TECHNIQUE,TOOL,1.06,model,False,check,proper_noun,4
+Remove,TECHNIQUE,MALWARE,1.06,model,False,check,proper_noun,1
+Volume Shadow Copy,TECHNIQUE,LOC,1.14,model,False,check,proper_noun,1
+WMI,TOOL,ORG,1.14,model,False,review,proper_noun,2
+Users,TECHNIQUE,LOC,1.17,model,False,check,proper_noun,1
+USER,TECHNIQUE,LOC,2.23,model,False,check,proper_noun,1
+Desktop,TECHNIQUE,TACTIC,1.26,model,False,check,proper_noun,1
+Tor,CON,TECHNIQUE,1.17,model,True,,proper_noun,1
+DNS,TECHNIQUE,ORG,1.11,model,False,check,proper_noun,1
+Microsoft,ORG,TECHNIQUE,1.16,model,True,,proper_noun,2
+Bing,TECHNIQUE,TACTIC,1.17,model,False,check,proper_noun,4
+IPs,LOC,ORG,1.01,model,False,check,proper_noun,3
+Inconclusive Only Microsoft,ORG,TECHNIQUE,1.0,model,False,check,proper_noun,1
+Scripting Interpreter,TECHNIQUE,TOOL,1.18,model,False,check,proper_noun,1
+Inhibit System Recovery Observed Command,TECHNIQUE,TACTIC,1.14,model,False,check,proper_noun,1
+Data Encrypted,TECHNIQUE,TACTIC,1.27,model,False,check,proper_noun,1
+Navigator,MALWARE,ORG,0.96,model,False,review,proper_noun,5
+Windows Management Instrumentation Layer,TECHNIQUE,ORG,1.16,model,False,check,proper_noun,1
+Registry Run Keys,TECHNIQUE,ORG,1.23,model,False,check,proper_noun,1
+Startup Folder Layer,TECHNIQUE,ORG,1.09,model,False,check,proper_noun,1
+Process Injection Layer,TECHNIQUE,TACTIC,1.22,model,False,check,proper_noun,1
+Enterprise,ORG,TECHNIQUE,2.09,model,False,check,proper_noun,1
+CSV,ORG,LOC,1.08,model,False,check,proper_noun,1
+OSINT,ORG,TECHNIQUE,1.05,model,False,check,proper_noun,1
+Activity Summary,TACTIC,TECHNIQUE,0.96,model,False,check,proper_noun,1
+Volume Shadow Copies,TECHNIQUE,LOC,1.11,model,False,check,proper_noun,1
+VPNs,TECHNIQUE,LOC,1.07,model,False,check,proper_noun,1
+GitHub,ORG,LOC,1.23,model,True,,proper_noun,1
+CVE,TECHNIQUE,ORG,1.1,model,False,check,proper_noun,2
+Ransomware,TECHNIQUE,CON,1.09,model,True,,proper_noun,1
+Megazord,ORG,CON,2.12,model,False,check,proper_noun,1
+Linux,ORG,MALWARE,1.04,model,False,check,proper_noun,1
+VMware,TECHNIQUE,CON,1.1,model,False,check,proper_noun,1
+FBI,ORG,LOC,1.23,model,True,,proper_noun,5
+Late September,MALWARE,TECHNIQUE,0.97,model,False,review,proper_noun,1
+Safe Mode,TECHNIQUE,LOC,1.18,model,False,check,proper_noun,1
+Networking,TECHNIQUE,TOOL,1.2,model,False,check,proper_noun,1
+VPN,LOC,ORG,1.06,model,False,check,proper_noun,3
+MFA,LOC,ORG,1.04,model,False,check,proper_noun,4
+CISA/FBI/HHS,ORG,LOC,1.25,model,False,check,proper_noun,1
+StopRansomware,TECHNIQUE,CON,1.19,model,False,check,proper_noun,4
+TechTarget,TECHNIQUE,MALWARE,1.1,model,False,check,proper_noun,2
+HealthTech,ORG,TECHNIQUE,1.07,model,False,check,proper_noun,2
+Security Trade,ORG,TECHNIQUE,1.11,model,False,check,proper_noun,1
+IDTechWire,MALWARE,TECHNIQUE,0.98,model,False,review,proper_noun,2
+ISC2,TECHNIQUE,TACTIC,1.06,model,False,check,proper_noun,1
+WaterISAC,ORG,MALWARE,0.99,model,False,check,proper_noun,1
+Akira Hits Safe Mode,TECHNIQUE,LOC,1.13,model,False,check,proper_noun,2
+Operations,ORG,TECHNIQUE,1.03,model,False,check,proper_noun,1
+Security Lead,ORG,TECHNIQUE,1.12,model,False,check,proper_noun,1
+EDR,MALWARE,TECHNIQUE,1.13,model,False,review,proper_noun,2
+SOC,TOOL,ORG,0.94,model,False,review,proper_noun,1
+Infrastructure,TACTIC,TECHNIQUE,0.95,model,False,check,proper_noun,1
+IAM,ORG,TECHNIQUE,0.01,model,False,review,proper_noun,1
+CISO,ORG,LOC,1.27,model,False,check,proper_noun,1
+Incident Response Lead Every,TECHNIQUE,TACTIC,1.19,model,False,check,proper_noun,1
+STIX,ORG,LOC,1.11,model,False,check,proper_noun,1
+Huntress,TECHNIQUE,TACTIC,1.06,model,False,check,proper_noun,1
+HHS,ORG,LOC,1.16,model,False,check,proper_noun,1
+PDF,TECHNIQUE,ORG,1.06,model,False,check,proper_noun,1
+Security,ORG,TECHNIQUE,1.22,model,False,check,proper_noun,1
+Enterprise Matrix,ORG,LOC,1.15,model,False,check,proper_noun,1
+Software,TECHNIQUE,ORG,1.1,model,False,check,proper_noun,1
+Ransomware Rebooting Around,TECHNIQUE,CON,1.25,model,False,check,proper_noun,1
+Known Exploited Vulnerabilities Catalog,TECHNIQUE,TACTIC,1.28,model,False,check,proper_noun,1
+Guide,MALWARE,LOC,1.03,model,False,review,proper_noun,1
+double extortion,TECHNIQUE,TACTIC,1.2,model,False,check,concept,1
+ransomware-as-a-service,TECHNIQUE,CON,1.02,model,True,,concept,1
+shadow copy,TECHNIQUE,MALWARE,1.17,model,False,check,concept,1
+credential theft,TACTIC,TECHNIQUE,1.17,model,False,check,concept,1
+multi-factor authentication,TECHNIQUE,TACTIC,1.23,model,False,check,concept,1
+critical infrastructure,TACTIC,TECHNIQUE,0.97,model,False,check,concept,1
+initial access,TACTIC,TECHNIQUE,1.15,model,True,,concept,1
+privilege escalation,TACTIC,TECHNIQUE,1.1,model,False,check,concept,1
+persistence,TACTIC,TECHNIQUE,1.21,model,True,,concept,1
+inhibit system recovery,TECHNIQUE,TACTIC,1.28,model,False,check,concept,1
+data encrypted for impact,TECHNIQUE,TACTIC,1.29,model,False,check,concept,1
+service stop,TECHNIQUE,ORG,1.18,model,False,check,concept,1
+data destruction,TACTIC,TECHNIQUE,0.97,model,False,check,concept,1
+process injection,TECHNIQUE,TACTIC,1.21,model,True,,concept,1
+hypervisor,TECHNIQUE,GROUP,1.06,model,False,check,concept,1
+backup,TECHNIQUE,ORG,1.07,model,False,check,concept,1
+vpn,LOC,ORG,1.06,model,False,check,concept,1
+edr,MALWARE,TECHNIQUE,1.13,model,False,review,concept,1
